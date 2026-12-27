@@ -1,0 +1,10 @@
+Ref,Qty,Value,Package,Main part,Where,Price seen,Date,Alternative
+U1 (chip),1,"LPC flash 4 Mbit, 3.3 V",PLCC-32,SST49LF040B-33-4C-NHE,"out of production, old stock only",-,2026-12-26,"AMIC A49LF040TL-33, Winbond W39V040CPZ (both old stock only)"
+U1 (socket),1,PLCC-32 socket,"THT, 2.54 mm hole grid",Assmann A-CCS 032-Z-T,DigiKey AE11106-ND,USD 2.12,2026-12-26,"Amphenol 54020-32030LF, USD 2.03, DigiKey 609-4704-ND (its drawing was not seen)"
+J1,1,"Socket 2x10, 2.54 mm","THT, right angle",Sullins PPTC102LJBN-RC,https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPTC102LJBN-RC/775982,USD 1.53,2026-12-26,"Any 2x10 2.54 mm right-angle female socket, body about 8.5 mm, tails up to 0.8 mm (LCSC C52016398, price not seen, drawing not seen)"
+R1,1,100 Ohm 1%,0805,Yageo RC0805FR-07100RL,DigiKey 311-100CRCT-ND (no stock on 2026-12-27),USD 0.10,2026-12-27,Any 82-120 Ohm resistor in 0805
+R2,1,10 kOhm 1%,0805,Yageo RC0805FR-0710KL,DigiKey 311-10.0KCRCT-ND,USD 0.10,2026-12-27,Any 10 kOhm resistor in 0805
+"C1,C2",2,"100 nF, X7R, 50 V",0805,Yageo CC0805KRX7R9BB104,DigiKey 311-1140-1-ND,USD 0.18 each,2026-12-27,"Any 100 nF X7R, 16 V or more, in 0805"
+JP1,1,"Pin header 1x2, 2.54 mm",THT,Adam Tech PH1-02-UA,https://www.digikey.com/en/products/detail/adam-tech/PH1-02-UA/9830266,USD 0.10 (from search result),2026-12-27,Any 1x2 pin header 2.54 mm
+JP1 (cap),1,"Jumper cap, 2.54 mm",-,Sullins QPC02SXGN-RC,https://www.digikey.com/en/products/detail/sullins-connector-solutions/QPC02SXGN-RC/2618262,USD 0.10 (from search result),2026-12-27,Any 2.54 mm jumper cap
+PCB,1,"30 x 37.5 mm, 2 layers, 1.6 mm",-,alix-lpc-bios-rev1.0-gerber.zip,https://jlcpcb.com,from USD 2 for 5 pcs (advertised price; not a quote; shipping extra),2026-12-27,Any PCB maker

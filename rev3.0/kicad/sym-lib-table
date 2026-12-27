@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "alix-lpc")(type "KiCad")(uri "${KIPRJMOD}/alix-lpc.kicad_sym")(options "")(descr "Parts of the ALIX LPC BIOS module"))
+)

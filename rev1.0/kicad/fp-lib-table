@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "alix-lpc")(type "KiCad")(uri "${KIPRJMOD}/alix-lpc.pretty")(options "")(descr "Parts of the ALIX LPC BIOS module"))
+)
